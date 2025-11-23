@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3 uid="uid://bckrixbisthgv"]
+
+[ext_resource type="PackedScene" uid="uid://ct8v65eiiioa8" path="res://Subviews/Subview_Base.tscn" id="1_iyarb"]
+
+[node name="SubviewBase" instance=ExtResource("1_iyarb")]
+HeaderText = "Connections & Networking"
+BodyText = ["Some industry clubs for game design include:[br][color=green]International Game Developers Association: IGDA[/color][br][color=green]Esports and Game Design Collective: EGD[/color][br][color=green]Full Sail’s Coding Club[/color] (For improving coding practice and networking with programmers)[br][color=green]Creative Writing Club[/color] (For networking with writers)[br][color=green]Cyber/IT Club[/color] (For new hardware possibilities in game design)", "IGDA and EGD require subscriptions or lifelong membership fees. [br]Full Sail clubs are free to join as an enrolled student.[br]How to use professional learning networks to expand my game design career:[br][color=orange]“Since many of these [loose-tie] contacts are less directly tied to you, they are less concerned with mitigating risk on your behalf” (Willyerd et al., The Two Networks Everyone Has, para. 7)[/color][br]By building loose-tie contacts, I am casting a larger net for opportunity. When my skills and experience are needed by someone who has networked with me, I will now be an option. "]
+
+[node name="BGRect" parent="Control" index="0"]
+offset_top = -291.00003
+offset_bottom = 1149.0

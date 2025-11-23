@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3 uid="uid://m0qxgo0wdjl4"]
+
+[ext_resource type="PackedScene" uid="uid://ct8v65eiiioa8" path="res://Subviews/Subview_Base.tscn" id="1_av4kx"]
+
+[node name="SubviewBase" instance=ExtResource("1_av4kx")]
+HeaderText = "Graduation Goal"
+BodyText = ["    I have witnessed firsthand the difficulty to enter the field without game-related experience. Software engineering experience was not enough to gain entrance to the field, and this was due to a combination of missing game design experience and inability to showcase my ability with a portfolio. This left me unable to get interviews and ultimately deciding to return to education. [color=green]Upon graduation, my goal is to possess the skills necessary to gain entrance into the game design and development field and to own a portfolio to prove it. [/color]"]
+
+[node name="BGRect" parent="Control" index="0"]
+offset_top = -291.00003
+offset_bottom = 1149.0

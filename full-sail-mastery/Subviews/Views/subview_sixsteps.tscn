@@ -1,0 +1,14 @@
+[gd_scene load_steps=2 format=3 uid="uid://0oy8oja7puto"]
+
+[ext_resource type="PackedScene" uid="uid://ct8v65eiiioa8" path="res://Subviews/Subview_Base.tscn" id="1_aba4j"]
+
+[node name="SubviewBase" instance=ExtResource("1_aba4j")]
+HeaderText = "Six Steps"
+BodyText = ["[color=green]1. Further my game design knowledge through my mastery journey.[/color][br]    Before diving into creating projects with peers, it is safest to extend my knowledge with more course experience. Once I have acquired more experience in designing from my courses, I am ready for the next step.", "[color=green]2. Network to find peers, either involved with game design or adjacent fields,  also looking to expand their portfolios.[/color][br]    This program grants a valuable chance to reach out to peers who may be interested in collaborating projects. It would be best to diversify the team with both game designers to help bolster each other’s knowledge and other disciplinary students to simulate realistic professional development environments. ", "[color=green]3. Collaborate with these peers to produce one or more presentable smaller scale projects.[/color][br]    Upon agreeing on a project idea, we must work together and put our learning into practice. By keeping scope small, we run lower-risk projects that are more feasible to polish in shorter amounts of time.", "[color=green]4. Prepare a website to present completed projects.[/color][br]    A website to showcase our completed projects provides a sense of professionality and polish. We demonstrate that we can publish games in an organized manner. ", "[color=green]5. Make completed projects readily playable online and accessible through my website. [/color][br]    Depending on the preferences of the team, the website will either provide downloadable files for the projects or links to external sites which will host the projects (itch.io, Steam, etc.)", "[color=green]6. Update my resume to include my new education and new collaborative experiences.[/color][br]    I will showcase this experience on my resume by updating my education, experience, projects, and website. "]
+
+[node name="BGRect" parent="Control" index="0"]
+offset_top = -291.00003
+offset_bottom = 1149.0
+
+[node name="BodyText" parent="Control" index="2"]
+text = "	[color=green]TEXT TEXT TEXT TEXT TEXT TEXT TEXT[/color]"

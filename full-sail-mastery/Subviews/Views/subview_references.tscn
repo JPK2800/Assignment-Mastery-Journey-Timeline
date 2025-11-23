@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3 uid="uid://c6lbyahay7dom"]
+
+[ext_resource type="PackedScene" uid="uid://ct8v65eiiioa8" path="res://Subviews/Subview_Base.tscn" id="1_k5w18"]
+
+[node name="SubviewBase" instance=ExtResource("1_k5w18")]
+HeaderText = "References"
+BodyText = ["AcatXIo. (2024). Waves Ribbon Blue Wallpaper [PNG Waves Ribbon Blue Wallpaper]. Pixabay. https://pixabay.com/illustrations/waves-ribbon-blue-wallpaper-8905720/[br][br]SoundReality. (2024, September 22). UI Droid [MP3 UI Droid]. Pixabay. https://pixabay.com/sound-effects/ui-droid-243468/[br][br]SoundReality. (2024, September 22). UI Exit Menu [MP3 UI Droid]. Pixabay. https://pixabay.com/sound-effects/ui-droid-243468/[br][br]", "SoundReality. (2024, September 22). UI Pop-Up[MP3 UI Droid]. Pixabay. https://pixabay.com/sound-effects/ui-droid-243468/[br][br]Webflippy. (2017). Background Black Background [JPG Background Black Background]. Pixabay. Download Background, Black Background, Backgrounds Abstract. Royalty-Free Stock Illustration Image - Pixabay[br][br]Willyerd, K., Mistick, B., & Grenny, J. (2016). Stretch: How to future-proof yourself for tomorrow’s workplace. John Wiley & Sons, Inc.[br][br]"]
+
+[node name="BGRect" parent="Control" index="0"]
+offset_top = -291.00003
+offset_bottom = 1149.0

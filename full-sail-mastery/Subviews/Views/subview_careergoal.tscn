@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://jhxeo6rk4gdc"]
+
+[ext_resource type="PackedScene" uid="uid://ct8v65eiiioa8" path="res://Subviews/Subview_Base.tscn" id="1_omuim"]
+
+[node name="SubviewBase" instance=ExtResource("1_omuim")]
+HeaderText = "Career Goal"
+BodyText = ["    [color=green]My overarching career goal is to acquire a professional game development position with creative control over a larger-scale project.[/color] While it will certainly not be easy, I intend on acquiring a role that allows for direct influence over a project’s design choices including gameplay, animation, art, music, and sound.  I would never anticipate being a sole designer, but to have influence over a large-scale project is my dream position."]
